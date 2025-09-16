@@ -14,4 +14,21 @@ namespace IdazmahairakoInterfazea
             Application.Run(new Form1());
         }
     }
+
+    public class Esaldia
+    {
+        //Atributuak
+        public string esaldiaBatuta;
+        private string Hitza { get; set; }
+
+        public string EsaldiaBatuta 
+        { 
+            get { return esaldiaBatuta; } 
+        }
+
+        public void SetEsaldiaBatuta(string hitza)
+        {
+            esaldiaBatuta = esaldiaBatuta + " " + hitza;
+        }
+    }
 }
